@@ -1,0 +1,312 @@
+{
+    "modularity": 0.3388,
+    "communities_count": 28,
+    "communities": [
+        {
+            "community": 1,
+            "users": 139,
+            "closed_profiles": 74,
+            "inner_edges": 3266,
+            "density": 0.3405,
+            "most_connected_users": [
+                233928143,
+                46904692,
+                132800201,
+                162849885,
+                450659953
+            ]
+        },
+        {
+            "community": 2,
+            "users": 133,
+            "closed_profiles": 73,
+            "inner_edges": 533,
+            "density": 0.0607,
+            "most_connected_users": [
+                532592283,
+                201607908,
+                538536845,
+                321064152,
+                458659356
+            ]
+        },
+        {
+            "community": 3,
+            "users": 47,
+            "closed_profiles": 25,
+            "inner_edges": 342,
+            "density": 0.3164,
+            "most_connected_users": [
+                258246367,
+                178847585,
+                554574103,
+                424354410,
+                181740551
+            ]
+        },
+        {
+            "community": 4,
+            "users": 44,
+            "closed_profiles": 19,
+            "inner_edges": 153,
+            "density": 0.1617,
+            "most_connected_users": [
+                467487370,
+                131306196,
+                655555459,
+                204929040,
+                78840635
+            ]
+        },
+        {
+            "community": 5,
+            "users": 26,
+            "closed_profiles": 13,
+            "inner_edges": 76,
+            "density": 0.2338,
+            "most_connected_users": [
+                201820620,
+                477231460,
+                747074444,
+                203795837,
+                305089854
+            ]
+        },
+        {
+            "community": 6,
+            "users": 4,
+            "closed_profiles": 2,
+            "inner_edges": 3,
+            "density": 0.5,
+            "most_connected_users": [
+                154223939,
+                860768041,
+                2957378,
+                12383766
+            ]
+        },
+        {
+            "community": 7,
+            "users": 4,
+            "closed_profiles": 2,
+            "inner_edges": 3,
+            "density": 0.5,
+            "most_connected_users": [
+                282991097,
+                349131764,
+                463613915,
+                211991739
+            ]
+        },
+        {
+            "community": 8,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                18906976
+            ]
+        },
+        {
+            "community": 9,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                73567869
+            ]
+        },
+        {
+            "community": 10,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                94667867
+            ]
+        },
+        {
+            "community": 11,
+            "users": 1,
+            "closed_profiles": 0,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                104039400
+            ]
+        },
+        {
+            "community": 12,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                112572922
+            ]
+        },
+        {
+            "community": 13,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                208509550
+            ]
+        },
+        {
+            "community": 14,
+            "users": 1,
+            "closed_profiles": 0,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                229166682
+            ]
+        },
+        {
+            "community": 15,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                260504815
+            ]
+        },
+        {
+            "community": 16,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                266473129
+            ]
+        },
+        {
+            "community": 17,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                276363588
+            ]
+        },
+        {
+            "community": 18,
+            "users": 1,
+            "closed_profiles": 0,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                288652036
+            ]
+        },
+        {
+            "community": 19,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                297370247
+            ]
+        },
+        {
+            "community": 20,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                310612458
+            ]
+        },
+        {
+            "community": 21,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                443451784
+            ]
+        },
+        {
+            "community": 22,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                490915013
+            ]
+        },
+        {
+            "community": 23,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                522532884
+            ]
+        },
+        {
+            "community": 24,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                599619783
+            ]
+        },
+        {
+            "community": 25,
+            "users": 1,
+            "closed_profiles": 0,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                648551601
+            ]
+        },
+        {
+            "community": 26,
+            "users": 1,
+            "closed_profiles": 0,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                660658305
+            ]
+        },
+        {
+            "community": 27,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                770734427
+            ]
+        },
+        {
+            "community": 28,
+            "users": 1,
+            "closed_profiles": 1,
+            "inner_edges": 0,
+            "density": 0,
+            "most_connected_users": [
+                894076146
+            ]
+        }
+    ]
+}

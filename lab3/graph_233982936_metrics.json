@@ -1,0 +1,53 @@
+{
+    "friends": 418,
+    "unavailable_friends": 224,
+    "unknown_pairs": 24976,
+    "total_pairs": 87153,
+    "full_graph": {
+        "nodes": 419,
+        "edges": 5444,
+        "density": 0.0622,
+        "avg_clustering": 0.5953,
+        "components": 1,
+        "isolated_nodes": 0,
+        "largest_component_nodes": 419,
+        "largest_component_diameter": 2
+    },
+    "without_source": {
+        "nodes": 418,
+        "edges": 5026,
+        "density": 0.0577,
+        "avg_clustering": 0.4585,
+        "components": 24,
+        "isolated_nodes": 21,
+        "largest_component_nodes": 389,
+        "largest_component_diameter": 8
+    },
+    "most_connected_users": [
+        {
+            "id": 233928143,
+            "friends_in_network": 135,
+            "total_friends": 486
+        },
+        {
+            "id": 46904692,
+            "friends_in_network": 132,
+            "total_friends": 788
+        },
+        {
+            "id": 132800201,
+            "friends_in_network": 130,
+            "total_friends": 725
+        },
+        {
+            "id": 162849885,
+            "friends_in_network": 126,
+            "total_friends": 965
+        },
+        {
+            "id": 295612710,
+            "friends_in_network": 119,
+            "total_friends": 447
+        }
+    ]
+}
