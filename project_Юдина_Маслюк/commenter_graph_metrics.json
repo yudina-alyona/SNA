@@ -1,0 +1,73 @@
+{
+    "nodes": 215,
+    "edges": 965,
+    "density": 0.0419,
+    "avg_clustering": 0.778,
+    "components": 1,
+    "largest_component_nodes": 215,
+    "diameter": 8,
+    "modularity": 0.7391,
+    "communities_count": 8,
+    "community_sizes": [
+        47,
+        40,
+        29,
+        29,
+        23,
+        21,
+        14,
+        12
+    ],
+    "top_commenters": [
+        {
+            "user_id": 5074103,
+            "degree": 54,
+            "comments": 51
+        },
+        {
+            "user_id": 3361218,
+            "degree": 39,
+            "comments": 15
+        },
+        {
+            "user_id": 104182347,
+            "degree": 27,
+            "comments": 13
+        },
+        {
+            "user_id": 569642143,
+            "degree": 26,
+            "comments": 25
+        },
+        {
+            "user_id": 673627887,
+            "degree": 25,
+            "comments": 1
+        },
+        {
+            "user_id": 22292071,
+            "degree": 25,
+            "comments": 3
+        },
+        {
+            "user_id": 107565285,
+            "degree": 25,
+            "comments": 1
+        },
+        {
+            "user_id": 79126781,
+            "degree": 25,
+            "comments": 3
+        },
+        {
+            "user_id": 4548095,
+            "degree": 25,
+            "comments": 1
+        },
+        {
+            "user_id": 406961269,
+            "degree": 25,
+            "comments": 1
+        }
+    ]
+}
